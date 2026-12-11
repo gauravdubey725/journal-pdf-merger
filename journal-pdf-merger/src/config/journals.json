@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Compiler Design",
+    "file": "compiler-design.pdf"
+  },
+  {
+    "name": "Deep Learning",
+    "file": "deep-learning.pdf"
+  },
+  {
+    "name": "Ethical Hacking",
+    "file": "ethical-hacking.pdf"
+  },
+  {
+    "name": "Information & Network Security",
+    "file": "information-network-security.pdf"
+  },
+  {
+    "name": "Natural Language Processing",
+    "file": "natural-language-processing.pdf"
+  },
+  {
+    "name": "NoSQL Technologies",
+    "file": "nosql-technologies.pdf"
+  }
+]
